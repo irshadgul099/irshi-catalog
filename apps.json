@@ -1,5 +1,11 @@
 {
   "apps": [
-    "https://play.google.com/store/apps/details?id=com.irshi.browser"
+    "https://play.google.com/store/apps/details?id=com.irshi.scanner",
+    "https://play.google.com/store/apps/details?id=com.irshi.notes",
+    "https://play.google.com/store/apps/details?id=com.irshi.torch",
+    "https://play.google.com/store/apps/details?id=com.irshi.browser",
+    "https://play.google.com/store/apps/details?id=com.irshi.keyboard",
+    "https://play.google.com/store/apps/details?id=com.irshi.counter",
+    "https://play.google.com/store/apps/details?id=com.irshi.calculator"
   ]
 }
